@@ -65,6 +65,8 @@ var (
 		"gc-cycles":   "",
 		"gc-cycle":    "",
 		"calls":       "",
+		"cleanups":    "",
+		"finalizers":  "",
 	}
 
 	// histogramStats defines all histogram statistics with their descriptions
